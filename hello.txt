@@ -1,4 +1,4 @@
 hello Git!
 This is the 2nd line
 I'm a student
-
+studying computer science
